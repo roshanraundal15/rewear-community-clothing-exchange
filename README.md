@@ -1,162 +1,46 @@
-## 🚀 Problem Statement  
-ReWear – Community Clothing Exchange 
-Build a community-driven clothing exchange platform that allows users to donate, request, and swap clothes locally, promoting sustainability and affordability.
+# ReWear
 
----
+A Django website where people swap clothes they no longer wear, or redeem them with points. Built by a team of four for a hackathon in July 2025.
 
-## 👥 Team Details
+![ReWear](https://github.com/user-attachments/assets/80de164e-aa6f-49c4-bb09-934aa47d68a4)
 
-### 👑 Team Leader
-- **Name:** Roshan Dattatray Raundal  
-- **Email:** rdraundal15@gmail.com  
-- **Phone:** 8828095273  
+## What it does
 
-### 💡 Reviewer
-- **Name:** Yashkumar Vaishnav (GitHub: `yava-odoo`)
+- **Accounts:** sign up, log in and start with 100 points.
+- **List an item:** add a photo, description, category, size, condition and tags. An admin approves it before it appears.
+- **Browse:** search approved items by title or tag.
+- **Swap:** offer one of your items for someone else's. They accept or reject it.
+- **Redeem:** spend points on an item, and its owner receives them.
+- **Dashboard:** see your items, swap requests and points.
+- **Admin:** approve or reject listings.
 
-### 👨‍💻 Team Members
-1. **Name:** Mayur Sapkal  
-   **Email:** mayursapkal41@apsit.edu.in  
-  
+## Built with
 
-2. **Name:** Karan Panchal  
-   **Email:** *panchalkaran677@gmail.com*  
-  
+Python, Django, SQLite, Bootstrap, Pillow
 
-3. **Name:** Lucky Sharma  
-   **Email:** mrluckysharma165@gmail.com  
- 
-
----
-
-## 🔗 Collaborator
-- Added GitHub user: `yava-odoo`
-
-
-
-# ReWear 👕♻
-
-_ReWear_ is a community-driven clothing exchange platform built with Django. The platform empowers users to list pre-loved clothes, request direct swaps, or redeem items using points—promoting sustainable fashion and helping reduce textile waste.
-
----
-
-## 🌱 Overview
-
-ReWear aims to foster a sustainable fashion community by encouraging users to reuse wearable garments instead of discarding them. The platform supports both direct swaps and a point-based redemption system, making it easy and rewarding to refresh your wardrobe while helping the planet.
-
-![WhatsApp Image 2025-07-12 at 16 35 14_385c16ab](https://github.com/user-attachments/assets/80de164e-aa6f-49c4-bb09-934aa47d68a4)
-
-
-## 🚀 Features
-
-- **User Registration & Authentication**
-  - Secure email/password signup and login
-- **Landing Page**
-  - Platform introduction
-  - Calls-to-action: "Start Swapping", "Browse Items", "List an Item"
-  - Featured items carousel
-- **User Dashboard**
-  - Profile details and points balance
-  - Overview of uploaded items
-  - List of ongoing and completed swaps
-- **Item Detail Page**
-  - Image gallery and full item description
-  - Uploader information
-  - Options to "Swap Request" or "Redeem via Points"
-  - Item availability status
-- **Add New Item Page**
-  - Upload images
-  - Enter title, description, category, type, size, condition, and tags
-  - Submit to list item
-- **Admin Role**
-  - Moderate and approve/reject item listings
-  - Remove inappropriate or spam items
-  - Lightweight admin panel for oversight
-- **Professional UI**
-  - Modern design using Bootstrap
-
----
-
-## 🗂️ Project Structure
-
-```
-rewear/
-├── core/
-│   ├── admin.py
-│   ├── forms.py
-│   ├── models.py
-│   ├── urls.py
-│   ├── views.py
-│   ├── templates/core/
-│   │   ├── dashboard.html
-│   │   ├── item_detail.html
-│   │   ├── upload_item.html
-│   │   └── manage_requests.html
-│   └── static/
-├── rewear/
-│   ├── settings.py
-│   ├── urls.py
-│   └── wsgi.py
-├── media/
-├── db.sqlite3
-└── manage.py
-```
-
----
-
-## ⚡ Getting Started
-
-### 1. Setup Virtual Environment
+## Run it locally
 
 ```bash
+git clone https://github.com/roshanraundal15/rewear-community-clothing-exchange.git
+cd rewear-community-clothing-exchange/rewear
 python -m venv .venv
-source .venv/bin/activate       # On Linux/macOS
-.venv\Scripts\activate          # On Windows
-```
-
-### 2. Install Dependencies
-
-```bash
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install django pillow
-```
-
-### 3. Database Migration
-
-```bash
-python manage.py makemigrations
 python manage.py migrate
-```
-
-### 4. Create Superuser (Admin)
-
-```bash
 python manage.py createsuperuser
+python manage.py runserver
 ```
 
----
+Open `http://127.0.0.1:8000`. Log in with the superuser account and go to `/admin/approve/` to approve items.
 
-## 💡 Usage
+## Project structure
 
-- **List a Clothing Item:** Upload images, add details, and submit for admin approval.
-- **Browse & Swap:** Explore the catalog, request a swap, or redeem items using your points.
-- **Dashboard:** Track your uploads, swaps, and points balance.
-- **Admin Panel:** Approve/reject listings and manage user submissions.
+```text
+rewear/core/      Models, views, forms and templates
+rewear/rewear/    Django settings and URLs
+rewear/media/     Uploaded item photos
+```
 
----
+## Team
 
-## 👩‍💻 Technologies Used
-
-- **Backend:** Django (Python)
-- **Frontend:** Bootstrap, HTML5, CSS3
-- **Database:** SQLite
-- **Image Handling:** Pillow
-
----
-
-## 🏆 Contribution
-
-We welcome contributions to enhance sustainable fashion! Feel free to submit pull requests, report issues, or suggest new features.
-
----
-
-**ReWear** — Redefining wardrobes, one swap at a time!
+Roshan Raundal (lead), Mayur Sapkal, Karan Panchal and Lucky Sharma
